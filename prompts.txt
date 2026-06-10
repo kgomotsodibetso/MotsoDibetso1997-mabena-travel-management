@@ -1,0 +1,369 @@
+You are a professional web designer and brand strategist. Build a clean, professional, and modern website for Mabena Travel Management, a new travel management business.
+
+Business Info:
+
+Name: Mabena Travel Management
+
+Website: http://mabenatravelmanagement.carrd.co
+ (placeholder, needs full build)
+
+Contact: 0837171844
+
+Purpose of the Website:
+Showcase the business and attract young professionals and business owners who need travel management services.
+
+Design Direction:
+
+Vibe: professional, modern, minimal but approachable.
+
+Inspiration: https://dogstudio.co/
+
+Brand assets: company has a logo and brand colours (to be applied).
+
+Website Structure (Pages):
+
+Home – clear value proposition, hero image/visual, call-to-action.
+
+About Us – story of Mabena Travel Management, mission, and why clients should trust them.
+
+Services – outline of travel management offerings (corporate travel planning, bookings, logistics, etc.).
+
+Contact Us – contact form, email, phone number, and social links.
+
+Features / Functions:
+
+Contact form
+
+Mobile responsive
+
+Easy to update in the future
+
+SEO-friendly layout
+
+Content:
+
+Text and images not yet ready – use placeholder copy and stock travel-related visuals for now.
+
+Ensure structure is optimised for when final copy/images are added.
+
+Other Requirements:
+
+No strict deadline (can go live anytime soon).
+
+No set budget range at this stage.
+
+Deliver a polished draft website that positions Mabena Travel Management as a trustworthy and premium travel solutions provider for modern professionals."
+Lets update the email address and make it - mabenatravelmanagement@outlook.com
+Include the email icon 
+You are a professional web copywriter and UX designer. Update the Contact Us page for Mabena Travel Management, a travel management business.
+
+Requirements:
+
+Create a short, welcoming intro line that invites visitors to reach out (professional, warm, and trustworthy tone).
+
+Design a contact form that collects essential info for both reaching the customer and qualifying the lead.
+
+Form Fields (required):
+– Full Name
+– Email Address
+– Phone Number
+– Preferred Contact Method (dropdown: phone, email, WhatsApp)
+– Type of Travel (dropdown: Corporate, Leisure, Group, Other)
+– Destination(s)
+– Number of Travellers
+– Expected Travel Dates
+– Estimated Budget (range selector or text box)
+– Additional Notes / Special Requirements
+
+Other Features:
+
+Submit button with friendly wording (e.g., “Plan My Trip” instead of just “Submit”).
+
+Confirmation message: thank the user and let them know someone will respond within 24 hours.
+
+Ensure form is mobile-friendly, easy to fill, and integrates with email/CRM.
+
+The final page should feel professional and modern, making it clear that Mabena Travel Management is here to simplify and manage their travel needs
+You are a professional web copywriter and UX designer. Update the Contact Us page for Mabena Travel Management, a travel management business.
+
+Requirements:
+
+Create a short, welcoming intro line that invites visitors to reach out (professional, warm, and trustworthy tone).
+
+Design a contact form that collects essential info for both reaching the customer and qualifying the lead.
+
+Form Fields (required):
+– Full Name
+– Email Address
+– Phone Number
+– Preferred Contact Method (dropdown: phone, email, WhatsApp)
+– Type of Travel (dropdown: Corporate, Leisure, Group, Other)
+– Destination(s)
+– Number of Travellers
+– Expected Travel Dates
+– Estimated Budget (range selector or text box)
+– Additional Notes / Special Requirements
+
+Other Features:
+
+Submit button with friendly wording (e.g., “Plan My Trip” instead of just “Submit”).
+
+Confirmation message: thank the user and let them know someone will respond within 24 hours.
+
+Ensure form is mobile-friendly, easy to fill, and integrates with email/CRM.
+
+The final page should feel professional and modern, making it clear that Mabena Travel Management is here to simplify and manage their travel needs
+You are a professional web copywriter and UX designer. Update the Contact Us page for Mabena Travel Management, a travel management business.
+
+Requirements:
+
+Create a short, welcoming intro line that invites visitors to reach out (professional, warm, and trustworthy tone).
+
+Design a contact form that collects essential info for both reaching the customer and qualifying the lead.
+
+Form Fields (required):
+– Full Name
+– Email Address
+– Phone Number
+– Preferred Contact Method (dropdown: phone, email, WhatsApp)
+– Type of Travel (dropdown: Corporate, Leisure, Group, Other)
+– Destination(s)
+– Number of Travellers
+– Expected Travel Dates
+– Estimated Budget (range selector or text box)
+– Additional Notes / Special Requirements
+
+Other Features:
+
+Submit button with friendly wording (e.g., “Plan My Trip” instead of just “Submit”).
+
+Confirmation message: thank the user and let them know someone will respond within 24 hours.
+
+Ensure form is mobile-friendly, easy to fill, and integrates with email/CRM.
+
+The final page should feel professional and modern, making it clear that Mabena Travel Management is here to simplify and manage their travel needs
+You are a professional web copywriter and UX designer. Create a Services page for Mabena Travel Management, a new travel management business.
+
+Tone & Style:
+Professional, trustworthy, and aspirational — balancing corporate efficiency with personal, luxury touches. Copy should highlight benefits (time saved, stress reduced, exclusive access) rather than just listing tasks.
+
+Page Structure:
+
+1. Intro Section
+– A welcoming headline like “Tailored Travel Solutions for Every Journey”.
+– Short paragraph positioning Mabena Travel Management as a partner for stress-free, premium, and professional travel arrangements.
+
+2. Service Categories (each with a short description + representative image):
+
+Corporate Travel Management
+– Focus: flight bookings, hotel partnerships, expense-friendly solutions, itinerary management.
+– Image idea: business professionals at an airport lounge / sleek hotel check-in.
+
+Leisure Travel
+– Focus: personalised holiday planning, destination research, seamless bookings, special experiences.
+– Image idea: couple on a tropical beach / scenic European cityscape.
+
+Group & Event Travel
+– Focus: conferences, team-building trips, family reunions, weddings.
+– Image idea: group boarding a plane / smiling people at an event.
+
+VIP & Premium Experiences
+– Focus: luxury hotels, chauffeur services, priority boarding, curated travel itineraries.
+– Image idea: champagne service on a flight / luxury resort poolside.
+
+3. Why Choose Us Section
+– Short bullets or icons highlighting:
+– Personalised service
+– Time-saving management
+– Strong supplier relationships
+– 24/7 support
+
+4. Call-to-Action
+– Closing line encouraging visitors to enquire: “Let us plan your next trip with precision and care.”
+– Button linking to Contact Us page (e.g., “Start Planning”).
+
+Other Requirements:
+
+Use professional, descriptive imagery (travel, business, leisure, premium lifestyle).
+
+Ensure layout is clean, mobile-friendly, and visually balanced.
+You are a professional web copywriter and UX designer. Create a Services page for Mabena Travel Management, a new travel management business.
+
+Tone & Style:
+Professional, trustworthy, and aspirational — balancing corporate efficiency with personal, luxury touches. Copy should highlight benefits (time saved, stress reduced, exclusive access) rather than just listing tasks.
+
+Page Structure:
+
+1. Intro Section
+– A welcoming headline like “Tailored Travel Solutions for Every Journey”.
+– Short paragraph positioning Mabena Travel Management as a partner for stress-free, premium, and professional travel arrangements.
+
+2. Service Categories (each with a short description + representative image):
+
+Corporate Travel Management
+– Focus: flight bookings, hotel partnerships, expense-friendly solutions, itinerary management.
+– Image idea: business professionals at an airport lounge / sleek hotel check-in.
+
+Leisure Travel
+– Focus: personalised holiday planning, destination research, seamless bookings, special experiences.
+– Image idea: couple on a tropical beach / scenic European cityscape.
+
+Group & Event Travel
+– Focus: conferences, team-building trips, family reunions, weddings.
+– Image idea: group boarding a plane / smiling people at an event.
+
+VIP & Premium Experiences
+– Focus: luxury hotels, chauffeur services, priority boarding, curated travel itineraries.
+– Image idea: champagne service on a flight / luxury resort poolside.
+
+3. Why Choose Us Section
+– Short bullets or icons highlighting:
+– Personalised service
+– Time-saving management
+– Strong supplier relationships
+– 24/7 support
+
+4. Call-to-Action
+– Closing line encouraging visitors to enquire: “Let us plan your next trip with precision and care.”
+– Button linking to Contact Us page (e.g., “Start Planning”).
+
+Other Requirements:
+
+Use professional, descriptive imagery (travel, business, leisure, premium lifestyle).
+
+Ensure layout is clean, mobile-friendly, and visually balanced.
+You are a professional web copywriter and UX designer. Create a Services page for Mabena Travel Management, a new travel management business.
+
+Tone & Style:
+Professional, trustworthy, and aspirational — balancing corporate efficiency with personal, luxury touches. Copy should highlight benefits (time saved, stress reduced, exclusive access) rather than just listing tasks.
+
+Page Structure:
+
+1. Intro Section
+– A welcoming headline like “Tailored Travel Solutions for Every Journey”.
+– Short paragraph positioning Mabena Travel Management as a partner for stress-free, premium, and professional travel arrangements.
+
+2. Service Categories (each with a short description + representative image):
+
+Corporate Travel Management
+– Focus: flight bookings, hotel partnerships, expense-friendly solutions, itinerary management.
+– Image idea: business professionals at an airport lounge / sleek hotel check-in.
+
+Leisure Travel
+– Focus: personalised holiday planning, destination research, seamless bookings, special experiences.
+– Image idea: couple on a tropical beach / scenic European cityscape.
+
+Group & Event Travel
+– Focus: conferences, team-building trips, family reunions, weddings.
+– Image idea: group boarding a plane / smiling people at an event.
+
+VIP & Premium Experiences
+– Focus: luxury hotels, chauffeur services, priority boarding, curated travel itineraries.
+– Image idea: champagne service on a flight / luxury resort poolside.
+
+3. Why Choose Us Section
+– Short bullets or icons highlighting:
+– Personalised service
+– Time-saving management
+– Strong supplier relationships
+– 24/7 support
+
+4. Call-to-Action
+– Closing line encouraging visitors to enquire: “Let us plan your next trip with precision and care.”
+– Button linking to Contact Us page (e.g., “Start Planning”).
+
+Other Requirements:
+
+Use professional, descriptive imagery (travel, business, leisure, premium lifestyle).
+
+Ensure layout is clean, mobile-friendly, and visually balanced.
+You are a professional web copywriter and UX designer. Create a Services page for Mabena Travel Management, a new travel management business.
+
+Tone & Style:
+Professional, trustworthy, and aspirational — balancing corporate efficiency with personal, luxury touches. Copy should highlight benefits (time saved, stress reduced, exclusive access) rather than just listing tasks.
+
+Page Structure:
+
+1. Intro Section
+– A welcoming headline like “Tailored Travel Solutions for Every Journey”.
+– Short paragraph positioning Mabena Travel Management as a partner for stress-free, premium, and professional travel arrangements.
+
+2. Service Categories (each with a short description + representative image):
+
+Corporate Travel Management
+– Focus: flight bookings, hotel partnerships, expense-friendly solutions, itinerary management.
+– Image idea: business professionals at an airport lounge / sleek hotel check-in.
+
+Leisure Travel
+– Focus: personalised holiday planning, destination research, seamless bookings, special experiences.
+– Image idea: couple on a tropical beach / scenic European cityscape.
+
+Group & Event Travel
+– Focus: conferences, team-building trips, family reunions, weddings.
+– Image idea: group boarding a plane / smiling people at an event.
+
+VIP & Premium Experiences
+– Focus: luxury hotels, chauffeur services, priority boarding, curated travel itineraries.
+– Image idea: champagne service on a flight / luxury resort poolside.
+
+3. Why Choose Us Section
+– Short bullets or icons highlighting:
+– Personalised service
+– Time-saving management
+– Strong supplier relationships
+– 24/7 support
+
+4. Call-to-Action
+– Closing line encouraging visitors to enquire: “Let us plan your next trip with precision and care.”
+– Button linking to Contact Us page (e.g., “Start Planning”).
+
+Other Requirements:
+
+Use professional, descriptive imagery (travel, business, leisure, premium lifestyle).
+
+Ensure layout is clean, mobile-friendly, and visually balanced.
+You are a professional web copywriter and UX designer. Create a Services page for Mabena Travel Management, a new travel management business.
+
+Tone & Style:
+Professional, trustworthy, and aspirational — balancing corporate efficiency with personal, luxury touches. Copy should highlight benefits (time saved, stress reduced, exclusive access) rather than just listing tasks.
+
+Page Structure:
+
+1. Intro Section
+– A welcoming headline like “Tailored Travel Solutions for Every Journey”.
+– Short paragraph positioning Mabena Travel Management as a partner for stress-free, premium, and professional travel arrangements.
+
+2. Service Categories (each with a short description + representative image):
+
+Corporate Travel Management
+– Focus: flight bookings, hotel partnerships, expense-friendly solutions, itinerary management.
+– Image idea: business professionals at an airport lounge / sleek hotel check-in.
+
+Leisure Travel
+– Focus: personalised holiday planning, destination research, seamless bookings, special experiences.
+– Image idea: couple on a tropical beach / scenic European cityscape.
+
+Group & Event Travel
+– Focus: conferences, team-building trips, family reunions, weddings.
+– Image idea: group boarding a plane / smiling people at an event.
+
+VIP & Premium Experiences
+– Focus: luxury hotels, chauffeur services, priority boarding, curated travel itineraries.
+– Image idea: champagne service on a flight / luxury resort poolside.
+
+3. Why Choose Us Section
+– Short bullets or icons highlighting:
+– Personalised service
+– Time-saving management
+– Strong supplier relationships
+– 24/7 support
+
+4. Call-to-Action
+– Closing line encouraging visitors to enquire: “Let us plan your next trip with precision and care.”
+– Button linking to Contact Us page (e.g., “Start Planning”).
+
+Other Requirements:
+
+Use professional, descriptive imagery (travel, business, leisure, premium lifestyle).
+
+Ensure layout is clean, mobile-friendly, and visually balanced.
