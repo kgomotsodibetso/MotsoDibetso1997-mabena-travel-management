@@ -4,419 +4,318 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mabena Travel Management | Premium Corporate Travel Solutions</title>
-    <meta name="description" content="Professional travel management services for businesses and professionals. We handle all your corporate travel needs with precision and care.">
-    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <meta name="description" content="Professional corporate travel management for businesses across Africa and beyond. We handle flights, accommodation, events and VIP travel with precision and 24/7 care.">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f172a'/%3E%3Cpath d='M27 6 7 14l7 3 3 7z' fill='%2338bdf8'/%3E%3Cpath d='m14 17 4 4 9-15z' fill='%237dd3fc'/%3E%3C/svg%3E">
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="script.js"></script>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
     <script src="https://unpkg.com/feather-icons"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-        .hero-gradient {
-            background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
-        }
-        .nav-link {
-            position: relative;
-        }
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 2px;
-            bottom: -2px;
-            left: 0;
-            background-color: #2563eb;
-            transition: width 0.3s ease;
-        }
-        .nav-link:hover::after {
-            width: 100%;
-        }
-        .service-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-gray-50">
+<body class="bg-slate-50 text-slate-700">
+    <a href="#main" class="skip-link">Skip to main content</a>
+
     <!-- Navigation -->
-    <nav class="fixed w-full bg-white shadow-sm z-50">
+    <nav class="site-nav fixed inset-x-0 top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-16">
-                <div class="flex items-center">
-                    <div class="flex-shrink-0 flex items-center">
-                        <!-- Logo placeholder -->
-                        <span class="text-xl font-bold text-blue-600">Mabena Travel</span>
-                    </div>
-                </div>
-                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
-                    <a href="index.html" class="nav-link text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Home</a>
-                    <a href="about.html" class="nav-link text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">About</a>
-                    <a href="services.html" class="nav-link text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Services</a>
-                    <a href="contact.html" class="nav-link text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Contact</a>
-                    <a href="contact.html" class="ml-8 inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center gap-2.5" aria-label="Mabena Travel — home">
+                    <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-ink text-brand-400">
+                        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 5 3 11l6 2 2 6z"/><path d="m11 19 4-4 6-10z"/></svg>
+                    </span>
+                    <span class="text-lg font-display font-bold text-ink">Mabena<span class="text-brand-600"> Travel</span></span>
+                </a>
+                <div class="hidden md:flex md:items-center md:space-x-8">
+                    <a href="index.html" aria-current="page" class="nav-link text-sm font-medium text-ink">Home</a>
+                    <a href="about.html" class="nav-link text-sm font-medium text-slate-600 hover:text-ink transition-colors">About</a>
+                    <a href="services.html" class="nav-link text-sm font-medium text-slate-600 hover:text-ink transition-colors">Services</a>
+                    <a href="contact.html" class="nav-link text-sm font-medium text-slate-600 hover:text-ink transition-colors">Contact</a>
+                    <a href="contact.html" class="inline-flex items-center gap-2 rounded-xl bg-brand-600 px-4 py-2 text-sm font-semibold text-white shadow-soft transition hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-500">
                         Get Started
+                        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                     </a>
                 </div>
-                <div class="-mr-2 flex items-center md:hidden">
-                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500" aria-expanded="false">
-                        <span class="sr-only">Open main menu</span>
-                        <i data-feather="menu"></i>
-                    </button>
-                </div>
+                <button type="button" data-menu-button aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    <span class="sr-only">Toggle navigation menu</span>
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" data-mobile-menu class="hidden md:hidden border-t border-slate-200 bg-white">
+            <div class="space-y-1 px-4 py-4">
+                <a href="index.html" class="block rounded-lg px-3 py-2.5 text-base font-medium text-ink bg-slate-50">Home</a>
+                <a href="about.html" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-600 hover:bg-slate-50">About</a>
+                <a href="services.html" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-600 hover:bg-slate-50">Services</a>
+                <a href="contact.html" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-600 hover:bg-slate-50">Contact</a>
+                <a href="contact.html" class="mt-2 block rounded-xl bg-brand-600 px-3 py-2.5 text-center text-base font-semibold text-white">Get Started</a>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <div class="relative hero-gradient overflow-hidden">
-        <div class="max-w-7xl mx-auto">
-            <div class="relative z-10 pb-8 sm:pb-16 md:pb-20 lg:max-w-2xl lg:w-full lg:pb-28 xl:pb-32">
-                <main class="mt-10 mx-auto max-w-7xl px-4 sm:mt-12 sm:px-6 md:mt-16 lg:mt-20 lg:px-8 xl:mt-28">
-                    <div class="sm:text-center lg:text-left pt-24">
-                        <h1 class="text-4xl tracking-tight font-extrabold text-white sm:text-5xl md:text-6xl">
-                            <span class="block">Elevate Your</span>
-                            <span class="block text-blue-200">Business Travel</span>
-                        </h1>
-                        <p class="mt-3 text-base text-blue-100 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
-                            Professional travel management solutions designed to save you time and money while ensuring seamless experiences.
-                        </p>
-                        <div class="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start">
-                            <div class="rounded-md shadow">
-                                <a href="contact.html" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-blue-700 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10">
-                                    Get Started
-                                </a>
-                            </div>
-                            <div class="mt-3 sm:mt-0 sm:ml-3">
-                                <a href="services.html" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-500 bg-opacity-60 hover:bg-opacity-70 md:py-4 md:text-lg md:px-10">
-                                    Our Services
-                                </a>
-                            </div>
+    <main id="main">
+    <!-- Hero -->
+    <section class="relative hero-gradient overflow-hidden">
+        <div class="absolute inset-0 hero-grid" aria-hidden="true"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-20 lg:pt-36 lg:pb-28">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-up">
+                    <span class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-brand-100 ring-1 ring-white/20">
+                        <span class="h-1.5 w-1.5 rounded-full bg-gold"></span>
+                        Trusted corporate travel partner since 2015
+                    </span>
+                    <h1 class="mt-5 text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold text-white leading-[1.05]">
+                        Elevate your <span class="text-brand-300">business travel</span>
+                    </h1>
+                    <p class="mt-5 text-lg text-slate-300 max-w-xl leading-relaxed">
+                        Professional travel management built to save you time and money — from flights and hotels to events and executive itineraries, handled end to end with 24/7 care.
+                    </p>
+                    <div class="mt-8 flex flex-col sm:flex-row gap-3">
+                        <a href="contact.html" class="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-3.5 text-base font-semibold text-ink shadow-card transition hover:bg-slate-100">
+                            Get Started
+                            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                        <a href="services.html" class="inline-flex items-center justify-center gap-2 rounded-xl bg-white/10 px-7 py-3.5 text-base font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20">
+                            Explore Services
+                        </a>
+                    </div>
+                    <dl class="mt-12 grid grid-cols-3 gap-6 max-w-md">
+                        <div>
+                            <dt class="text-3xl font-display font-bold text-white"><span data-counter="500" data-suffix="+">500+</span></dt>
+                            <dd class="mt-1 text-sm text-slate-400">Clients served</dd>
+                        </div>
+                        <div>
+                            <dt class="text-3xl font-display font-bold text-white"><span data-counter="25" data-suffix="%">25%</span></dt>
+                            <dd class="mt-1 text-sm text-slate-400">Avg. cost saved</dd>
+                        </div>
+                        <div>
+                            <dt class="text-3xl font-display font-bold text-white">24/7</dt>
+                            <dd class="mt-1 text-sm text-slate-400">Live support</dd>
+                        </div>
+                    </dl>
+                </div>
+                <div class="relative" data-aos="fade-left" data-aos-delay="150">
+                    <div class="img-fallback overflow-hidden rounded-3xl shadow-2xl ring-1 ring-white/10">
+                        <img class="h-[420px] w-full object-cover" loading="eager" decoding="async" width="800" height="840"
+                             src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=70"
+                             srcset="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=480&q=70 480w, https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=70 800w"
+                             sizes="(min-width: 1024px) 40vw, 90vw"
+                             alt="View of an airplane wing above the clouds at sunset"
+                             onerror="this.style.display='none'">
+                    </div>
+                    <div class="absolute -bottom-5 -left-5 hidden sm:flex items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-card">
+                        <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brand-50 text-brand-600">
+                            <i data-feather="check-circle"></i>
+                        </span>
+                        <div>
+                            <p class="text-sm font-semibold text-ink">Itinerary confirmed</p>
+                            <p class="text-xs text-slate-500">Average booking in under 2 hrs</p>
                         </div>
                     </div>
-                </main>
+                </div>
             </div>
         </div>
-        <div class="lg:absolute lg:inset-y-0 lg:right-0 lg:w-1/2">
-            <img class="h-56 w-full object-cover sm:h-72 md:h-96 lg:w-full lg:h-full" src="http://static.photos/travel/1200x630/10" alt="Business travelers at airport">
-        </div>
-    </div>
+    </section>
 
-    <!-- Trust Indicators -->
-    <div class="bg-white py-12">
+    <!-- Trust logos -->
+    <section class="bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <p class="text-center text-xs font-semibold uppercase tracking-widest text-slate-400">Trusted by teams at leading organisations</p>
+            <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 items-center justify-items-center opacity-70">
+                <span class="text-lg font-display font-bold tracking-tight text-slate-400">Northwind</span>
+                <span class="text-lg font-display font-bold tracking-tight text-slate-400">Acme Corp</span>
+                <span class="text-lg font-display font-bold tracking-tight text-slate-400">Vertex</span>
+                <span class="text-lg font-display font-bold tracking-tight text-slate-400">Lumina</span>
+                <span class="text-lg font-display font-bold tracking-tight text-slate-400 col-span-2 sm:col-span-1">Sahara Group</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section class="bg-white py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="lg:text-center">
-                <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">Trusted by professionals</h2>
-                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-                    Why choose Mabena Travel
-                </p>
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-sm font-semibold uppercase tracking-widest text-brand-600">Why Mabena Travel</h2>
+                <p class="mt-3 text-3xl sm:text-4xl font-display font-bold text-ink">Built for professionals who can't afford friction</p>
             </div>
-
-            <div class="mt-10">
-                <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4">
-                    <div class="text-center" data-aos="fade-up">
-                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white mx-auto">
-                            <i data-feather="clock"></i>
-                        </div>
-                        <div class="mt-5">
-                            <h3 class="text-lg leading-6 font-medium text-gray-900">Time Savings</h3>
-                            <p class="mt-2 text-base text-gray-500">
-                                Focus on your business while we handle all travel logistics.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="text-center" data-aos="fade-up" data-aos-delay="100">
-                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white mx-auto">
-                            <i data-feather="dollar-sign"></i>
-                        </div>
-                        <div class="mt-5">
-                            <h3 class="text-lg leading-6 font-medium text-gray-900">Cost Effective</h3>
-                            <p class="mt-2 text-base text-gray-500">
-                                Access exclusive rates and negotiate better deals for you.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="text-center" data-aos="fade-up" data-aos-delay="200">
-                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white mx-auto">
-                            <i data-feather="globe"></i>
-                        </div>
-                        <div class="mt-5">
-                            <h3 class="text-lg leading-6 font-medium text-gray-900">Global Network</h3>
-                            <p class="mt-2 text-base text-gray-500">
-                                Seamless travel arrangements anywhere in the world.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="text-center" data-aos="fade-up" data-aos-delay="300">
-                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white mx-auto">
-                            <i data-feather="headphones"></i>
-                        </div>
-                        <div class="mt-5">
-                            <h3 class="text-lg leading-6 font-medium text-gray-900">24/7 Support</h3>
-                            <p class="mt-2 text-base text-gray-500">
-                                Assistance whenever you need it, wherever you are.
-                            </p>
-                        </div>
-                    </div>
+            <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="rounded-2xl border border-slate-100 bg-slate-50/60 p-6 lift" data-aos="fade-up">
+                    <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-600 text-white"><i data-feather="clock"></i></span>
+                    <h3 class="mt-5 text-lg font-semibold text-ink">Time savings</h3>
+                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">Focus on your business while we handle every travel logistic, end to end.</p>
+                </div>
+                <div class="rounded-2xl border border-slate-100 bg-slate-50/60 p-6 lift" data-aos="fade-up" data-aos-delay="100">
+                    <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-600 text-white"><i data-feather="dollar-sign"></i></span>
+                    <h3 class="mt-5 text-lg font-semibold text-ink">Cost effective</h3>
+                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">Access exclusive negotiated rates and smarter routing on every booking.</p>
+                </div>
+                <div class="rounded-2xl border border-slate-100 bg-slate-50/60 p-6 lift" data-aos="fade-up" data-aos-delay="200">
+                    <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-600 text-white"><i data-feather="globe"></i></span>
+                    <h3 class="mt-5 text-lg font-semibold text-ink">Global network</h3>
+                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">Seamless arrangements anywhere in the world through trusted partners.</p>
+                </div>
+                <div class="rounded-2xl border border-slate-100 bg-slate-50/60 p-6 lift" data-aos="fade-up" data-aos-delay="300">
+                    <span class="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-600 text-white"><i data-feather="headphones"></i></span>
+                    <h3 class="mt-5 text-lg font-semibold text-ink">24/7 support</h3>
+                    <p class="mt-2 text-sm text-slate-600 leading-relaxed">Real people ready to help whenever and wherever you need it.</p>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- Featured Service -->
-    <div class="relative bg-gray-50 pt-16 pb-20 px-4 sm:px-6 lg:pt-24 lg:pb-28 lg:px-8">
-        <div class="absolute inset-0">
-            <div class="bg-white h-1/3 sm:h-2/3"></div>
-        </div>
-        <div class="relative max-w-7xl mx-auto">
-            <div class="text-center">
-                <h2 class="text-3xl tracking-tight font-extrabold text-gray-900 sm:text-4xl">
-                    Our Premium Services
-                </h2>
-                <p class="mt-3 max-w-2xl mx-auto text-xl text-gray-500 sm:mt-4">
-                    Tailored solutions for your business travel needs
-                </p>
+    <!-- Featured services -->
+    <section class="bg-slate-50 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-sm font-semibold uppercase tracking-widest text-brand-600">Our premium services</h2>
+                <p class="mt-3 text-3xl sm:text-4xl font-display font-bold text-ink">Tailored solutions for every journey</p>
             </div>
-            <div class="mt-12 max-w-lg mx-auto grid gap-5 lg:grid-cols-3 lg:max-w-none">
-                <div class="flex flex-col rounded-lg shadow-lg overflow-hidden transition-all duration-300 service-card">
-                    <div class="flex-shrink-0">
-                        <img class="h-48 w-full object-cover" src="http://static.photos/business/640x360/1" alt="Corporate travel">
+            <div class="mt-14 grid gap-6 lg:grid-cols-3">
+                <article class="flex flex-col overflow-hidden rounded-2xl bg-white shadow-card lift">
+                    <div class="img-fallback h-48 overflow-hidden">
+                        <img class="h-48 w-full object-cover" loading="lazy" decoding="async" width="640" height="360"
+                             src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=640&q=70"
+                             alt="Two professionals shaking hands in a corporate setting" onerror="this.style.display='none'">
                     </div>
-                    <div class="flex-1 bg-white p-6 flex flex-col justify-between">
-                        <div class="flex-1">
-                            <p class="text-sm font-medium text-blue-600">
-                                Corporate Travel
-                            </p>
-                            <a href="services.html" class="block mt-2">
-                                <h3 class="text-xl font-semibold text-gray-900">
-                                    Comprehensive Travel Management
-                                </h3>
-                                <p class="mt-3 text-base text-gray-500">
-                                    End-to-end travel solutions including flights, accommodations, and ground transportation.
-                                </p>
-                            </a>
-                        </div>
+                    <div class="flex flex-1 flex-col p-6">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-brand-600">Corporate travel</p>
+                        <h3 class="mt-2 text-xl font-semibold text-ink">Comprehensive travel management</h3>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed flex-1">End-to-end solutions covering flights, accommodation and ground transportation.</p>
+                        <a href="services.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-brand-700">Learn more <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
                     </div>
-                </div>
-
-                <div class="flex flex-col rounded-lg shadow-lg overflow-hidden transition-all duration-300 service-card">
-                    <div class="flex-shrink-0">
-                        <img class="h-48 w-full object-cover" src="http://static.photos/conference/640x360/2" alt="Event planning">
+                </article>
+                <article class="flex flex-col overflow-hidden rounded-2xl bg-white shadow-card lift">
+                    <div class="img-fallback h-48 overflow-hidden">
+                        <img class="h-48 w-full object-cover" loading="lazy" decoding="async" width="640" height="360"
+                             src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=640&q=70"
+                             alt="Audience seated at a corporate conference" onerror="this.style.display='none'">
                     </div>
-                    <div class="flex-1 bg-white p-6 flex flex-col justify-between">
-                        <div class="flex-1">
-                            <p class="text-sm font-medium text-blue-600">
-                                Group Travel
-                            </p>
-                            <a href="services.html" class="block mt-2">
-                                <h3 class="text-xl font-semibold text-gray-900">
-                                    Conference & Event Planning
-                                </h3>
-                                <p class="mt-3 text-base text-gray-500">
-                                    Hassle-free group travel coordination for conferences, meetings, and corporate events.
-                                </p>
-                            </a>
-                        </div>
+                    <div class="flex flex-1 flex-col p-6">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-brand-600">Group travel</p>
+                        <h3 class="mt-2 text-xl font-semibold text-ink">Conference &amp; event planning</h3>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed flex-1">Hassle-free coordination for conferences, meetings and corporate events.</p>
+                        <a href="services.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-brand-700">Learn more <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
                     </div>
-                </div>
-
-                <div class="flex flex-col rounded-lg shadow-lg overflow-hidden transition-all duration-300 service-card">
-                    <div class="flex-shrink-0">
-                        <img class="h-48 w-full object-cover" src="http://static.photos/executive/640x360/3" alt="VIP travel">
+                </article>
+                <article class="flex flex-col overflow-hidden rounded-2xl bg-white shadow-card lift">
+                    <div class="img-fallback h-48 overflow-hidden">
+                        <img class="h-48 w-full object-cover" loading="lazy" decoding="async" width="640" height="360"
+                             src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=640&q=70"
+                             alt="Elegant luxury hotel lobby" onerror="this.style.display='none'">
                     </div>
-                    <div class="flex-1 bg-white p-6 flex flex-col justify-between">
-                        <div class="flex-1">
-                            <p class="text-sm font-medium text-blue-600">
-                                Executive Services
-                            </p>
-                            <a href="services.html" class="block mt-2">
-                                <h3 class="text-xl font-semibold text-gray-900">
-                                    VIP Travel Solutions
-                                </h3>
-                                <p class="mt-3 text-base text-gray-500">
-                                    Premium services for executives including private aviation and luxury accommodations.
-                                </p>
-                            </a>
-                        </div>
+                    <div class="flex flex-1 flex-col p-6">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-brand-600">Executive services</p>
+                        <h3 class="mt-2 text-xl font-semibold text-ink">VIP travel solutions</h3>
+                        <p class="mt-3 text-sm text-slate-600 leading-relaxed flex-1">Premium service for executives, from private aviation to luxury stays.</p>
+                        <a href="services.html" class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-brand-700">Learn more <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- CTA Section -->
-    <div class="bg-blue-700">
-        <div class="max-w-2xl mx-auto text-center py-16 px-4 sm:py-20 sm:px-6 lg:px-8">
-            <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
-                <span class="block">Ready to simplify your business travel?</span>
-                <span class="block">Get started today.</span>
-            </h2>
-            <p class="mt-4 text-lg leading-6 text-blue-200">
-                Let us handle the complexities while you focus on what matters most.
-            </p>
-            <a href="contact.html" class="mt-8 w-full inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-blue-600 bg-white hover:bg-blue-50 sm:w-auto">
+    <!-- Testimonials -->
+    <section class="bg-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-sm font-semibold uppercase tracking-widest text-brand-600">What clients say</h2>
+                <p class="mt-3 text-3xl sm:text-4xl font-display font-bold text-ink">Loved by busy teams</p>
+            </div>
+            <div class="mt-14 grid gap-6 md:grid-cols-3">
+                <figure class="rounded-2xl border border-slate-100 bg-slate-50/60 p-7" data-aos="fade-up">
+                    <div class="flex gap-0.5 text-gold" aria-label="Rated 5 out of 5">
+                        <i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i>
+                    </div>
+                    <blockquote class="mt-4 text-slate-700 leading-relaxed">"Mabena took our entire travel programme off our plate. We've cut costs noticeably and our team finally stopped chasing itineraries."</blockquote>
+                    <figcaption class="mt-5 flex items-center gap-3">
+                        <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-600 text-sm font-semibold text-white">TM</span>
+                        <span><span class="block text-sm font-semibold text-ink">Thabo M.</span><span class="block text-xs text-slate-500">Operations Director, Vertex</span></span>
+                    </figcaption>
+                </figure>
+                <figure class="rounded-2xl border border-slate-100 bg-slate-50/60 p-7" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex gap-0.5 text-gold" aria-label="Rated 5 out of 5">
+                        <i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i>
+                    </div>
+                    <blockquote class="mt-4 text-slate-700 leading-relaxed">"Their 24/7 support is the real deal. A cancelled flight in Nairobi was rebooked before I even left the gate."</blockquote>
+                    <figcaption class="mt-5 flex items-center gap-3">
+                        <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-600 text-sm font-semibold text-white">LK</span>
+                        <span><span class="block text-sm font-semibold text-ink">Lerato K.</span><span class="block text-xs text-slate-500">Regional Manager, Lumina</span></span>
+                    </figcaption>
+                </figure>
+                <figure class="rounded-2xl border border-slate-100 bg-slate-50/60 p-7" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex gap-0.5 text-gold" aria-label="Rated 5 out of 5">
+                        <i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i><i data-feather="star" class="h-4 w-4 fill-current"></i>
+                    </div>
+                    <blockquote class="mt-4 text-slate-700 leading-relaxed">"Professional, transparent and genuinely proactive. The executive service makes our leadership travel effortless."</blockquote>
+                    <figcaption class="mt-5 flex items-center gap-3">
+                        <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-brand-600 text-sm font-semibold text-white">SN</span>
+                        <span><span class="block text-sm font-semibold text-ink">Sipho N.</span><span class="block text-xs text-slate-500">CFO, Sahara Group</span></span>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-ink relative overflow-hidden">
+        <div class="absolute inset-0 hero-grid opacity-50" aria-hidden="true"></div>
+        <div class="relative max-w-3xl mx-auto text-center py-20 px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-display font-bold text-white">Ready to simplify your business travel?</h2>
+            <p class="mt-4 text-lg text-slate-300">Let us handle the complexities while you focus on what matters most.</p>
+            <a href="contact.html" class="mt-8 inline-flex items-center justify-center gap-2 rounded-xl bg-brand-600 px-8 py-3.5 text-base font-semibold text-white shadow-card transition hover:bg-brand-700">
                 Contact Us
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
         </div>
-    </div>
+    </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="bg-gray-800">
-        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+    <footer class="bg-ink border-t border-white/5">
+        <div class="max-w-7xl mx-auto py-14 px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
                 <div class="col-span-2">
-                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">
-                        Mabena Travel Management
-                    </h3>
-                    <p class="mt-4 text-base text-gray-300">
-                        Professional travel solutions for businesses and professionals. We make corporate travel seamless and efficient.
-                    </p>
+                    <div class="flex items-center gap-2.5">
+                        <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 text-brand-400">
+                            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 5 3 11l6 2 2 6z"/><path d="m11 19 4-4 6-10z"/></svg>
+                        </span>
+                        <span class="text-lg font-display font-bold text-white">Mabena Travel</span>
+                    </div>
+                    <p class="mt-4 max-w-sm text-sm text-slate-400 leading-relaxed">Professional travel solutions for businesses and professionals. We make corporate travel seamless and efficient.</p>
                 </div>
                 <div>
-                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">
-                        Quick Links
-                    </h3>
-                    <ul class="mt-4 space-y-4">
-                        <li>
-                            <a href="index.html" class="text-base text-gray-300 hover:text-white">
-                                Home
-                            </a>
-                        </li>
-                        <li>
-                            <a href="about.html" class="text-base text-gray-300 hover:text-white">
-                                About Us
-                            </a>
-                        </li>
-                        <li>
-                            <a href="services.html" class="text-base text-gray-300 hover:text-white">
-                                Services
-                            </a>
-                        </li>
-                        <li>
-                            <a href="contact.html" class="text-base text-gray-300 hover:text-white">
-                                Contact
-                            </a>
-                        </li>
+                    <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-500">Quick Links</h3>
+                    <ul class="mt-4 space-y-3 text-sm">
+                        <li><a href="index.html" class="text-slate-300 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-slate-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-slate-300 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-slate-300 hover:text-white transition-colors">Contact</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">
-                        Contact
-                    </h3>
-                    <ul class="mt-4 space-y-4">
-                        <li class="flex">
-                            <i data-feather="phone" class="text-gray-300 h-5 w-5 mr-2"></i>
-                            <span class="text-base text-gray-300">083 717 1844</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i data-feather="mail" class="text-gray-300 h-5 w-5 mr-2"></i>
-                            <span class="text-base text-gray-300">mabenatravelmanagement@outlook.com</span>
-                        </li>
+                    <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-500">Contact</h3>
+                    <ul class="mt-4 space-y-3 text-sm">
+                        <li><a href="tel:0837171844" class="flex items-center gap-2 text-slate-300 hover:text-white transition-colors"><i data-feather="phone" class="h-4 w-4"></i> 083 717 1844</a></li>
+                        <li><a href="mailto:mabenatravelmanagement@outlook.com" class="flex items-center gap-2 text-slate-300 hover:text-white transition-colors break-all"><i data-feather="mail" class="h-4 w-4"></i> mabenatravelmanagement@outlook.com</a></li>
                     </ul>
-                    <div class="mt-4 flex space-x-6">
-                        <a href="#" class="text-gray-400 hover:text-white">
-                            <i data-feather="facebook"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white">
-                            <i data-feather="twitter"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white">
-                            <i data-feather="linkedin"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white">
-                            <i data-feather="instagram"></i>
-                        </a>
+                    <div class="mt-5 flex gap-3">
+                        <a href="#" aria-label="Facebook" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-slate-400 hover:bg-white/10 hover:text-white transition"><i data-feather="facebook" class="h-4 w-4"></i></a>
+                        <a href="#" aria-label="Twitter" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-slate-400 hover:bg-white/10 hover:text-white transition"><i data-feather="twitter" class="h-4 w-4"></i></a>
+                        <a href="#" aria-label="LinkedIn" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-slate-400 hover:bg-white/10 hover:text-white transition"><i data-feather="linkedin" class="h-4 w-4"></i></a>
+                        <a href="#" aria-label="Instagram" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-slate-400 hover:bg-white/10 hover:text-white transition"><i data-feather="instagram" class="h-4 w-4"></i></a>
                     </div>
                 </div>
             </div>
-            <div class="mt-8 border-t border-gray-700 pt-8 md:flex md:items-center md:justify-between">
-                <div class="flex space-x-6 md:order-2">
-                    <a href="#" class="text-gray-400 hover:text-gray-300">Privacy Policy</a>
-                    <a href="#" class="text-gray-400 hover:text-gray-300">Terms of Service</a>
+            <div class="mt-10 border-t border-white/10 pt-8 md:flex md:items-center md:justify-between">
+                <div class="flex gap-6 text-sm md:order-2">
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">Terms of Service</a>
                 </div>
-                <p class="mt-8 text-base text-gray-400 md:mt-0 md:order-1">
-                    &copy; 2023 Mabena Travel Management. All rights reserved.
-                </p>
+                <p class="mt-6 md:mt-0 md:order-1 text-sm text-slate-500">&copy; <span data-year>2024</span> Mabena Travel Management. All rights reserved.</p>
             </div>
         </div>
     </footer>
-    <script>
-        AOS.init({
-            duration: 800,
-            easing: 'ease-in-out',
-            once: true
-        });
-        feather.replace();
-        
-        // Mobile menu toggle functionality
-        const mobileMenuButton = document.querySelector('[aria-expanded]');
-        const mobileMenu = document.createElement('div');
-        mobileMenu.className = 'hidden md:hidden fixed inset-0 bg-white z-50 pt-16';
-        mobileMenu.innerHTML = `
-            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-                <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:text-gray-900 hover:bg-gray-50">Home</a>
-                <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-500 hover:text-gray-900 hover:bg-gray-50">About</a>
-                <a href="services.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-500 hover:text-gray-900 hover:bg-gray-50">Services</a>
-                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-500 hover:text-gray-900 hover:bg-gray-50">Contact</a>
-                <a href="contact.html" class="block w-full px-5 py-3 text-center font-medium text-blue-600 bg-gray-50 hover:bg-gray-100 rounded-md">Get Started</a>
-            </div>
-        `;
-        document.body.appendChild(mobileMenu);
-
-        mobileMenuButton.addEventListener('click', () => {
-            const expanded = mobileMenuButton.getAttribute('aria-expanded') === 'true';
-            mobileMenuButton.setAttribute('aria-expanded', !expanded);
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        // Smooth scroll for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({ behavior: 'smooth' });
-                }
-            });
-        });
-
-        // Dynamic stats counter
-        const animateCounter = (element, target) => {
-            let current = 0;
-            const increment = target / 100;
-            const timer = setInterval(() => {
-                current += increment;
-                if (current >= target) {
-                    current = target;
-                    clearInterval(timer);
-                }
-                element.textContent = Math.floor(current);
-            }, 20);
-        };
-
-        // Intersection Observer for animations
-        const observerOptions = {
-            threshold: 0.5,
-            rootMargin: '0px 0px -100px 0px'
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('animate-in');
-                }
-            });
-        }, observerOptions);
-
-        document.querySelectorAll('[data-aos]').forEach(el => {
-            observer.observe(el);
-        });
-    </script>
 </body>
 </html>

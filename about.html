@@ -4,468 +4,230 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us | Mabena Travel Management</title>
-    <meta name="description" content="Learn about Mabena Travel Management and our mission to provide exceptional corporate travel solutions.">
-    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <meta name="description" content="Learn about Mabena Travel Management — our story, values and the team behind exceptional corporate travel solutions across Africa and beyond.">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f172a'/%3E%3Cpath d='M27 6 7 14l7 3 3 7z' fill='%2338bdf8'/%3E%3Cpath d='m14 17 4 4 9-15z' fill='%237dd3fc'/%3E%3C/svg%3E">
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="script.js"></script>
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
     <script src="https://unpkg.com/feather-icons"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-        .nav-link {
-            position: relative;
-        }
-        .nav-link::after {
-            content: '';
-            position: absolute;
-            width: 0;
-            height: 2px;
-            bottom: -2px;
-            left: 0;
-            background-color: #2563eb;
-            transition: width 0.3s ease;
-        }
-        .nav-link:hover::after {
-            width: 100%;
-        }
-        .timeline-item::before {
-            content: '';
-            position: absolute;
-            left: -38px;
-            top: 0;
-            width: 16px;
-            height: 16px;
-            border-radius: 50%;
-            background: #2563eb;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-gray-50">
+<body class="bg-slate-50 text-slate-700">
+    <a href="#main" class="skip-link">Skip to main content</a>
+
     <!-- Navigation -->
-    <nav class="fixed w-full bg-white shadow-sm z-50">
+    <nav class="site-nav fixed inset-x-0 top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-16">
-                <div class="flex items-center">
-                    <div class="flex-shrink-0 flex items-center">
-                        <span class="text-xl font-bold text-blue-600">Mabena Travel</span>
-                    </div>
-                </div>
-                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
-                    <a href="index.html" class="nav-link text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Home</a>
-                    <a href="about.html" class="nav-link text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">About</a>
-                    <a href="services.html" class="nav-link text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Services</a>
-                    <a href="contact.html" class="nav-link text-gray-500 hover:text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">Contact</a>
-                    <a href="contact.html" class="ml-8 inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center gap-2.5" aria-label="Mabena Travel — home">
+                    <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-ink text-brand-400">
+                        <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 5 3 11l6 2 2 6z"/><path d="m11 19 4-4 6-10z"/></svg>
+                    </span>
+                    <span class="text-lg font-display font-bold text-ink">Mabena<span class="text-brand-600"> Travel</span></span>
+                </a>
+                <div class="hidden md:flex md:items-center md:space-x-8">
+                    <a href="index.html" class="nav-link text-sm font-medium text-slate-600 hover:text-ink transition-colors">Home</a>
+                    <a href="about.html" aria-current="page" class="nav-link text-sm font-medium text-ink">About</a>
+                    <a href="services.html" class="nav-link text-sm font-medium text-slate-600 hover:text-ink transition-colors">Services</a>
+                    <a href="contact.html" class="nav-link text-sm font-medium text-slate-600 hover:text-ink transition-colors">Contact</a>
+                    <a href="contact.html" class="inline-flex items-center gap-2 rounded-xl bg-brand-600 px-4 py-2 text-sm font-semibold text-white shadow-soft transition hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand-500">
                         Get Started
+                        <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                     </a>
                 </div>
-                <div class="-mr-2 flex items-center md:hidden">
-                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500" aria-expanded="false">
-                        <span class="sr-only">Open main menu</span>
-                        <i data-feather="menu"></i>
-                    </button>
-                </div>
+                <button type="button" data-menu-button aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-500">
+                    <span class="sr-only">Toggle navigation menu</span>
+                    <i data-feather="menu"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" data-mobile-menu class="hidden md:hidden border-t border-slate-200 bg-white">
+            <div class="space-y-1 px-4 py-4">
+                <a href="index.html" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-600 hover:bg-slate-50">Home</a>
+                <a href="about.html" class="block rounded-lg px-3 py-2.5 text-base font-medium text-ink bg-slate-50">About</a>
+                <a href="services.html" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-600 hover:bg-slate-50">Services</a>
+                <a href="contact.html" class="block rounded-lg px-3 py-2.5 text-base font-medium text-slate-600 hover:bg-slate-50">Contact</a>
+                <a href="contact.html" class="mt-2 block rounded-xl bg-brand-600 px-3 py-2.5 text-center text-base font-semibold text-white">Get Started</a>
             </div>
         </div>
     </nav>
 
-    <!-- Page Header -->
-    <div class="relative bg-blue-700 overflow-hidden pt-24 pb-16">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="relative z-10">
-                <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
-                    Our Story
-                </h1>
-                <p class="mt-6 text-xl text-blue-100 max-w-3xl">
-                    Founded with a vision to transform corporate travel, Mabena Travel Management brings expertise, innovation, and personalized service to every journey.
-                </p>
+    <main id="main">
+    <!-- Page header -->
+    <section class="relative hero-gradient overflow-hidden">
+        <div class="absolute inset-0 hero-grid" aria-hidden="true"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-20">
+            <div class="max-w-3xl" data-aos="fade-up">
+                <span class="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-brand-100 ring-1 ring-white/20">Our story</span>
+                <h1 class="mt-5 text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold text-white leading-[1.05]">More than just travel agents</h1>
+                <p class="mt-6 text-lg text-slate-300 leading-relaxed">Founded with a vision to transform corporate travel, Mabena Travel Management brings expertise, innovation and personalised service to every journey.</p>
             </div>
         </div>
-        <div class="absolute inset-0">
-            <img class="h-full w-full object-cover opacity-20" src="http://static.photos/travel/1200x630/12" alt="Travel background">
-        </div>
-    </div>
+    </section>
 
-    <!-- About Content -->
-    <div class="py-16 bg-white overflow-hidden">
+    <!-- Story + stats -->
+    <section class="bg-white py-20 overflow-hidden">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="lg:grid lg:grid-cols-2 lg:gap-8 lg:items-center">
-                <div class="relative lg:row-start-1 lg:col-start-2" data-aos="fade-left">
-                    <div class="relative text-base mx-auto max-w-prose lg:max-w-none">
-                        <figure>
-                            <div class="aspect-w-12 aspect-h-7 lg:aspect-none">
-                                <img class="rounded-lg shadow-lg object-cover object-center" src="http://static.photos/office/640x360/5" alt="Our team working">
-                            </div>
-                            <figcaption class="mt-3 flex text-sm text-gray-500">
-                                <i data-feather="camera" class="flex-shrink-0 h-5 w-5 text-gray-400 mr-2"></i>
-                                The Mabena Travel team at our headquarters
-                            </figcaption>
-                        </figure>
+            <div class="lg:grid lg:grid-cols-2 lg:gap-12 lg:items-center">
+                <div class="relative" data-aos="fade-right">
+                    <div class="img-fallback overflow-hidden rounded-3xl shadow-card">
+                        <img class="w-full h-[360px] object-cover" loading="lazy" decoding="async" width="640" height="360"
+                             src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=720&q=70"
+                             alt="The Mabena Travel team collaborating at their headquarters" onerror="this.style.display='none'">
                     </div>
+                    <p class="mt-3 flex items-center gap-2 text-sm text-slate-500"><i data-feather="camera" class="h-4 w-4 text-slate-400"></i> The Mabena Travel team at our headquarters</p>
                 </div>
-                <div class="mt-8 lg:mt-0" data-aos="fade-right">
-                    <div class="text-base max-w-prose mx-auto lg:max-w-none">
-                        <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">Who We Are</h2>
-                        <h3 class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-                            More Than Just Travel Agents
-                        </h3>
+                <div class="mt-10 lg:mt-0" data-aos="fade-left">
+                    <h2 class="text-sm font-semibold uppercase tracking-widest text-brand-600">Who we are</h2>
+                    <p class="mt-3 text-3xl sm:text-4xl font-display font-bold text-ink">Strategic travel, not just bookings</p>
+                    <div class="mt-5 space-y-4 text-slate-600 leading-relaxed">
+                        <p>Mabena Travel Management was founded in 2015 with a simple mission: to make corporate travel seamless, efficient and stress-free. We saw business professionals spending too much time managing logistics instead of doing their core work.</p>
+                        <p>Our team combines decades of travel-industry experience with modern technology to deliver exceptional service. We don't just book flights and hotels — we build strategic travel programmes aligned with your business objectives.</p>
+                        <p>Based in Johannesburg but serving clients across Africa and internationally, we've built a reputation for reliability, attention to detail, and going above and beyond.</p>
                     </div>
-                    <div class="mt-5 prose prose-blue text-gray-500 mx-auto lg:max-w-none lg:row-start-1 lg:col-start-1">
-                        <p>
-                            Mabena Travel Management was founded in 2015 with a simple mission: to make corporate travel seamless, efficient, and stress-free. We recognized that business professionals were spending too much time managing travel logistics instead of focusing on their core work.
-                        </p>
-                        <p class="mt-4">
-                            Our team combines decades of experience in the travel industry with innovative technology solutions to deliver exceptional service. We're not just booking flights and hotels—we're creating strategic travel programs that align with your business objectives.
-                        </p>
-                        <p class="mt-4">
-                            Based in Johannesburg but serving clients across Africa and internationally, we've built a reputation for reliability, attention to detail, and going above and beyond for our clients.
-                        </p>
-                    </div>
+                    <dl class="mt-8 grid grid-cols-3 gap-6">
+                        <div><dt class="text-3xl font-display font-bold text-ink"><span data-counter="8" data-suffix="+">8+</span></dt><dd class="mt-1 text-sm text-slate-500">Years operating</dd></div>
+                        <div><dt class="text-3xl font-display font-bold text-ink"><span data-counter="15" data-suffix="+">15+</span></dt><dd class="mt-1 text-sm text-slate-500">Travel specialists</dd></div>
+                        <div><dt class="text-3xl font-display font-bold text-ink"><span data-counter="500" data-suffix="+">500+</span></dt><dd class="mt-1 text-sm text-slate-500">Clients served</dd></div>
+                    </dl>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- Values Section -->
-    <div class="bg-gray-50 py-16">
+    <!-- Values -->
+    <section class="bg-slate-50 py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="lg:text-center">
-                <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">Our Values</h2>
-                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-                    The Principles That Guide Us
-                </p>
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-sm font-semibold uppercase tracking-widest text-brand-600">Our values</h2>
+                <p class="mt-3 text-3xl sm:text-4xl font-display font-bold text-ink">The principles that guide us</p>
             </div>
-
-            <div class="mt-10">
-                <div class="space-y-10 md:space-y-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-10">
-                    <div class="relative" data-aos="fade-up">
-                        <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
-                            <i data-feather="target"></i>
-                        </div>
-                        <div class="ml-16">
-                            <h3 class="text-lg leading-6 font-medium text-gray-900">Client-Centric Approach</h3>
-                            <p class="mt-2 text-base text-gray-500">
-                                Your success is our priority. We tailor our services to your specific needs and business objectives.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="relative" data-aos="fade-up" data-aos-delay="100">
-                        <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
-                            <i data-feather="shield"></i>
-                        </div>
-                        <div class="ml-16">
-                            <h3 class="text-lg leading-6 font-medium text-gray-900">Integrity & Transparency</h3>
-                            <p class="mt-2 text-base text-gray-500">
-                                We build trust through honest communication and clear, upfront pricing with no hidden fees.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="relative" data-aos="fade-up" data-aos-delay="200">
-                        <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
-                            <i data-feather="zap"></i>
-                        </div>
-                        <div class="ml-16">
-                            <h3 class="text-lg leading-6 font-medium text-gray-900">Innovation</h3>
-                            <p class="mt-2 text-base text-gray-500">
-                                We continuously adopt new technologies and processes to improve your travel experience.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="relative" data-aos="fade-up" data-aos-delay="300">
-                        <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
-                            <i data-feather="globe"></i>
-                        </div>
-                        <div class="ml-16">
-                            <h3 class="text-lg leading-6 font-medium text-gray-900">Global Perspective</h3>
-                            <p class="mt-2 text-base text-gray-500">
-                                With partners worldwide, we deliver seamless travel experiences across borders and cultures.
-                            </p>
-                        </div>
-                    </div>
+            <div class="mt-14 grid gap-6 sm:grid-cols-2">
+                <div class="flex gap-5 rounded-2xl border border-slate-100 bg-white p-6 lift" data-aos="fade-up">
+                    <span class="inline-flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-brand-600 text-white"><i data-feather="target"></i></span>
+                    <div><h3 class="text-lg font-semibold text-ink">Client-centric approach</h3><p class="mt-2 text-sm text-slate-600 leading-relaxed">Your success is our priority. We tailor our services to your specific needs and business objectives.</p></div>
+                </div>
+                <div class="flex gap-5 rounded-2xl border border-slate-100 bg-white p-6 lift" data-aos="fade-up" data-aos-delay="100">
+                    <span class="inline-flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-brand-600 text-white"><i data-feather="shield"></i></span>
+                    <div><h3 class="text-lg font-semibold text-ink">Integrity &amp; transparency</h3><p class="mt-2 text-sm text-slate-600 leading-relaxed">We build trust through honest communication and clear, upfront pricing with no hidden fees.</p></div>
+                </div>
+                <div class="flex gap-5 rounded-2xl border border-slate-100 bg-white p-6 lift" data-aos="fade-up" data-aos-delay="200">
+                    <span class="inline-flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-brand-600 text-white"><i data-feather="zap"></i></span>
+                    <div><h3 class="text-lg font-semibold text-ink">Innovation</h3><p class="mt-2 text-sm text-slate-600 leading-relaxed">We continuously adopt new technologies and processes to improve your travel experience.</p></div>
+                </div>
+                <div class="flex gap-5 rounded-2xl border border-slate-100 bg-white p-6 lift" data-aos="fade-up" data-aos-delay="300">
+                    <span class="inline-flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-brand-600 text-white"><i data-feather="globe"></i></span>
+                    <div><h3 class="text-lg font-semibold text-ink">Global perspective</h3><p class="mt-2 text-sm text-slate-600 leading-relaxed">With partners worldwide, we deliver seamless travel experiences across borders and cultures.</p></div>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- Timeline Section -->
-    <div class="bg-white py-16">
+    <!-- Timeline -->
+    <section class="bg-white py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="lg:text-center">
-                <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">Our Journey</h2>
-                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-                    Milestones & Achievements
-                </p>
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-sm font-semibold uppercase tracking-widest text-brand-600">Our journey</h2>
+                <p class="mt-3 text-3xl sm:text-4xl font-display font-bold text-ink">Milestones &amp; achievements</p>
             </div>
-
-            <div class="mt-16">
-                <div class="relative max-w-lg mx-auto lg:max-w-7xl">
-                    <div class="relative lg:grid lg:grid-cols-2 lg:gap-8 lg:items-start">
-                        <div class="relative">
-                            <!-- Left column timeline items -->
-                            <div class="space-y-8">
-                                <div class="pl-8 relative timeline-item" data-aos="fade-right">
-                                    <h3 class="text-lg leading-6 font-medium text-gray-900">2015</h3>
-                                    <p class="mt-1 text-base text-gray-500">
-                                        Founded Mabena Travel Management with a team of 3 travel experts in Johannesburg.
-                                    </p>
-                                </div>
-
-                                <div class="pl-8 relative timeline-item" data-aos="fade-right" data-aos-delay="100">
-                                    <h3 class="text-lg leading-6 font-medium text-gray-900">2017</h3>
-                                    <p class="mt-1 text-base text-gray-500">
-                                        Expanded service offerings to include comprehensive corporate travel programs.
-                                    </p>
-                                </div>
-
-                                <div class="pl-8 relative timeline-item" data-aos="fade-right" data-aos-delay="200">
-                                    <h3 class="text-lg leading-6 font-medium text-gray-900">2019</h3>
-                                    <p class="mt-1 text-base text-gray-500">
-                                        Launched our proprietary travel management platform for clients.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="mt-10 sm:mt-0">
-                            <!-- Right column timeline items -->
-                            <div class="space-y-8">
-                                <div class="pl-8 relative timeline-item" data-aos="fade-left">
-                                    <h3 class="text-lg leading-6 font-medium text-gray-900">2020</h3>
-                                    <p class="mt-1 text-base text-gray-500">
-                                        Recognized as one of South Africa's fastest growing travel management companies.
-                                    </p>
-                                </div>
-
-                                <div class="pl-8 relative timeline-item" data-aos="fade-left" data-aos-delay="100">
-                                    <h3 class="text-lg leading-6 font-medium text-gray-900">2021</h3>
-                                    <p class="mt-1 text-base text-gray-500">
-                                        Expanded our team to 15 travel specialists serving clients across Africa.
-                                    </p>
-                                </div>
-
-                                <div class="pl-8 relative timeline-item" data-aos="fade-left" data-aos-delay="200">
-                                    <h3 class="text-lg leading-6 font-medium text-gray-900">2023</h3>
-                                    <p class="mt-1 text-base text-gray-500">
-                                        Launched our premium executive travel service for C-suite clients.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+            <div class="mt-16 max-w-3xl mx-auto">
+                <div class="relative border-l-2 border-slate-200 pl-10 space-y-10">
+                    <div class="relative timeline-item" data-aos="fade-up"><h3 class="text-lg font-semibold text-ink">2015</h3><p class="mt-1 text-sm text-slate-600 leading-relaxed">Founded Mabena Travel Management with a team of 3 travel experts in Johannesburg.</p></div>
+                    <div class="relative timeline-item" data-aos="fade-up"><h3 class="text-lg font-semibold text-ink">2017</h3><p class="mt-1 text-sm text-slate-600 leading-relaxed">Expanded service offerings to include comprehensive corporate travel programmes.</p></div>
+                    <div class="relative timeline-item" data-aos="fade-up"><h3 class="text-lg font-semibold text-ink">2019</h3><p class="mt-1 text-sm text-slate-600 leading-relaxed">Launched our proprietary travel management platform for clients.</p></div>
+                    <div class="relative timeline-item" data-aos="fade-up"><h3 class="text-lg font-semibold text-ink">2020</h3><p class="mt-1 text-sm text-slate-600 leading-relaxed">Recognised as one of South Africa's fastest-growing travel management companies.</p></div>
+                    <div class="relative timeline-item" data-aos="fade-up"><h3 class="text-lg font-semibold text-ink">2021</h3><p class="mt-1 text-sm text-slate-600 leading-relaxed">Grew our team to 15 travel specialists serving clients across Africa.</p></div>
+                    <div class="relative timeline-item" data-aos="fade-up"><h3 class="text-lg font-semibold text-ink">2023</h3><p class="mt-1 text-sm text-slate-600 leading-relaxed">Launched our premium executive travel service for C-suite clients.</p></div>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- Team Section -->
-    <div class="bg-gray-50 py-16">
+    <!-- Team -->
+    <section class="bg-slate-50 py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="lg:text-center">
-                <h2 class="text-base text-blue-600 font-semibold tracking-wide uppercase">Meet The Team</h2>
-                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
-                    Our Travel Experts
-                </p>
-                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
-                    Dedicated professionals committed to delivering exceptional service.
-                </p>
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-sm font-semibold uppercase tracking-widest text-brand-600">Meet the team</h2>
+                <p class="mt-3 text-3xl sm:text-4xl font-display font-bold text-ink">Our travel experts</p>
+                <p class="mt-4 text-lg text-slate-600">Dedicated professionals committed to delivering exceptional service.</p>
             </div>
-
-            <div class="mt-10">
-                <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
-                    <div class="bg-white rounded-lg shadow overflow-hidden" data-aos="fade-up">
-                        <div class="h-48 w-full bg-blue-500 flex items-center justify-center">
-                            <i data-feather="user" class="h-24 w-24 text-white"></i>
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-lg font-medium text-gray-900">Founder & CEO</h3>
-                            <p class="mt-1 text-base text-gray-500">
-                                With 15+ years in the travel industry, our founder leads with vision and deep industry knowledge.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="bg-white rounded-lg shadow overflow-hidden" data-aos="fade-up" data-aos-delay="100">
-                        <div class="h-48 w-full bg-blue-500 flex items-center justify-center">
-                            <i data-feather="users" class="h-24 w-24 text-white"></i>
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-lg font-medium text-gray-900">Travel Consultants</h3>
-                            <p class="mt-1 text-base text-gray-500">
-                                Our expert consultants handle all aspects of your travel with precision and care.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="bg-white rounded-lg shadow overflow-hidden" data-aos="fade-up" data-aos-delay="200">
-                        <div class="h-48 w-full bg-blue-500 flex items-center justify-center">
-                            <i data-feather="headphones" class="h-24 w-24 text-white"></i>
-                        </div>
-                        <div class="p-6">
-                            <h3 class="text-lg font-medium text-gray-900">Support Team</h3>
-                            <p class="mt-1 text-base text-gray-500">
-                                Available 24/7 to assist with any travel needs or emergencies wherever you are.
-                            </p>
-                        </div>
-                    </div>
+            <div class="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <div class="overflow-hidden rounded-2xl bg-white shadow-card lift" data-aos="fade-up">
+                    <div class="flex h-44 items-center justify-center bg-gradient-to-br from-ink to-brand-700 text-white"><i data-feather="user" class="h-16 w-16"></i></div>
+                    <div class="p-6"><h3 class="text-lg font-semibold text-ink">Founder &amp; CEO</h3><p class="mt-1 text-sm text-slate-600 leading-relaxed">With 15+ years in the travel industry, our founder leads with vision and deep industry knowledge.</p></div>
+                </div>
+                <div class="overflow-hidden rounded-2xl bg-white shadow-card lift" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex h-44 items-center justify-center bg-gradient-to-br from-ink to-brand-700 text-white"><i data-feather="users" class="h-16 w-16"></i></div>
+                    <div class="p-6"><h3 class="text-lg font-semibold text-ink">Travel Consultants</h3><p class="mt-1 text-sm text-slate-600 leading-relaxed">Our expert consultants handle every aspect of your travel with precision and care.</p></div>
+                </div>
+                <div class="overflow-hidden rounded-2xl bg-white shadow-card lift" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex h-44 items-center justify-center bg-gradient-to-br from-ink to-brand-700 text-white"><i data-feather="headphones" class="h-16 w-16"></i></div>
+                    <div class="p-6"><h3 class="text-lg font-semibold text-ink">Support Team</h3><p class="mt-1 text-sm text-slate-600 leading-relaxed">Available 24/7 to assist with any travel needs or emergencies, wherever you are.</p></div>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- CTA Section -->
-    <div class="bg-blue-700">
-        <div class="max-w-2xl mx-auto text-center py-16 px-4 sm:py-20 sm:px-6 lg:px-8">
-            <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
-                <span class="block">Ready to experience</span>
-                <span class="block">the Mabena difference?</span>
-            </h2>
-            <p class="mt-4 text-lg leading-6 text-blue-200">
-                Let's discuss how we can streamline your corporate travel program.
-            </p>
-            <a href="contact.html" class="mt-8 w-full inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-blue-600 bg-white hover:bg-blue-50 sm:w-auto">
+    <!-- CTA -->
+    <section class="bg-ink relative overflow-hidden">
+        <div class="absolute inset-0 hero-grid opacity-50" aria-hidden="true"></div>
+        <div class="relative max-w-3xl mx-auto text-center py-20 px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-display font-bold text-white">Ready to experience the Mabena difference?</h2>
+            <p class="mt-4 text-lg text-slate-300">Let's discuss how we can streamline your corporate travel programme.</p>
+            <a href="contact.html" class="mt-8 inline-flex items-center justify-center gap-2 rounded-xl bg-brand-600 px-8 py-3.5 text-base font-semibold text-white shadow-card transition hover:bg-brand-700">
                 Get in Touch
+                <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
         </div>
-    </div>
+    </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="bg-gray-800">
-        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+    <footer class="bg-ink border-t border-white/5">
+        <div class="max-w-7xl mx-auto py-14 px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
                 <div class="col-span-2">
-                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">
-                        Mabena Travel Management
-                    </h3>
-                    <p class="mt-4 text-base text-gray-300">
-                        Professional travel solutions for businesses and professionals. We make corporate travel seamless and efficient.
-                    </p>
+                    <div class="flex items-center gap-2.5">
+                        <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-white/10 text-brand-400">
+                            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 5 3 11l6 2 2 6z"/><path d="m11 19 4-4 6-10z"/></svg>
+                        </span>
+                        <span class="text-lg font-display font-bold text-white">Mabena Travel</span>
+                    </div>
+                    <p class="mt-4 max-w-sm text-sm text-slate-400 leading-relaxed">Professional travel solutions for businesses and professionals. We make corporate travel seamless and efficient.</p>
                 </div>
                 <div>
-                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">
-                        Quick Links
-                    </h3>
-                    <ul class="mt-4 space-y-4">
-                        <li>
-                            <a href="index.html" class="text-base text-gray-300 hover:text-white">
-                                Home
-                            </a>
-                        </li>
-                        <li>
-                            <a href="about.html" class="text-base text-gray-300 hover:text-white">
-                                About Us
-                            </a>
-                        </li>
-                        <li>
-                            <a href="services.html" class="text-base text-gray-300 hover:text-white">
-                                Services
-                            </a>
-                        </li>
-                        <li>
-                            <a href="contact.html" class="text-base text-gray-300 hover:text-white">
-                                Contact
-                            </a>
-                        </li>
+                    <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-500">Quick Links</h3>
+                    <ul class="mt-4 space-y-3 text-sm">
+                        <li><a href="index.html" class="text-slate-300 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-slate-300 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="text-slate-300 hover:text-white transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-slate-300 hover:text-white transition-colors">Contact</a></li>
                     </ul>
                 </div>
                 <div>
-                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">
-                        Contact
-                    </h3>
-                    <ul class="mt-4 space-y-4">
-                        <li class="flex">
-                            <i data-feather="phone" class="text-gray-300 h-5 w-5 mr-2"></i>
-                            <span class="text-base text-gray-300">083 717 1844</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i data-feather="mail" class="text-gray-300 h-5 w-5 mr-2"></i>
-                            <span class="text-base text-gray-300">mabenatravelmanagement@outlook.com</span>
-                        </li>
+                    <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-500">Contact</h3>
+                    <ul class="mt-4 space-y-3 text-sm">
+                        <li><a href="tel:0837171844" class="flex items-center gap-2 text-slate-300 hover:text-white transition-colors"><i data-feather="phone" class="h-4 w-4"></i> 083 717 1844</a></li>
+                        <li><a href="mailto:mabenatravelmanagement@outlook.com" class="flex items-center gap-2 text-slate-300 hover:text-white transition-colors break-all"><i data-feather="mail" class="h-4 w-4"></i> mabenatravelmanagement@outlook.com</a></li>
                     </ul>
-                    <div class="mt-4 flex space-x-6">
-                        <a href="#" class="text-gray-400 hover:text-white">
-                            <i data-feather="facebook"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white">
-                            <i data-feather="twitter"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white">
-                            <i data-feather="linkedin"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-white">
-                            <i data-feather="instagram"></i>
-                        </a>
+                    <div class="mt-5 flex gap-3">
+                        <a href="#" aria-label="Facebook" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-slate-400 hover:bg-white/10 hover:text-white transition"><i data-feather="facebook" class="h-4 w-4"></i></a>
+                        <a href="#" aria-label="Twitter" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-slate-400 hover:bg-white/10 hover:text-white transition"><i data-feather="twitter" class="h-4 w-4"></i></a>
+                        <a href="#" aria-label="LinkedIn" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-slate-400 hover:bg-white/10 hover:text-white transition"><i data-feather="linkedin" class="h-4 w-4"></i></a>
+                        <a href="#" aria-label="Instagram" class="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-white/5 text-slate-400 hover:bg-white/10 hover:text-white transition"><i data-feather="instagram" class="h-4 w-4"></i></a>
                     </div>
                 </div>
             </div>
-            <div class="mt-8 border-t border-gray-700 pt-8 md:flex md:items-center md:justify-between">
-                <div class="flex space-x-6 md:order-2">
-                    <a href="#" class="text-gray-400 hover:text-gray-300">Privacy Policy</a>
-                    <a href="#" class="text-gray-400 hover:text-gray-300">Terms of Service</a>
+            <div class="mt-10 border-t border-white/10 pt-8 md:flex md:items-center md:justify-between">
+                <div class="flex gap-6 text-sm md:order-2">
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-slate-400 hover:text-white transition-colors">Terms of Service</a>
                 </div>
-                <p class="mt-8 text-base text-gray-400 md:mt-0 md:order-1">
-                    &copy; 2023 Mabena Travel Management. All rights reserved.
-                </p>
+                <p class="mt-6 md:mt-0 md:order-1 text-sm text-slate-500">&copy; <span data-year>2024</span> Mabena Travel Management. All rights reserved.</p>
             </div>
         </div>
     </footer>
-    <script>
-        AOS.init({
-            duration: 800,
-            easing: 'ease-in-out',
-            once: true
-        });
-        feather.replace();
-        
-        // Mobile menu toggle functionality
-        const mobileMenuButton = document.querySelector('[aria-expanded]');
-        const mobileMenu = document.createElement('div');
-        mobileMenu.className = 'hidden md:hidden fixed inset-0 bg-white z-50 pt-16';
-        mobileMenu.innerHTML = `
-            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-                <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-900 hover:text-gray-900 hover:bg-gray-50">Home</a>
-                <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-500 hover:text-gray-900 hover:bg-gray-50">About</a>
-                <a href="services.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-500 hover:text-gray-900 hover:bg-gray-50">Services</a>
-                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-500 hover:text-gray-900 hover:bg-gray-50">Contact</a>
-                <a href="contact.html" class="block w-full px-5 py-3 text-center font-medium text-blue-600 bg-gray-50 hover:bg-gray-100 rounded-md">Get Started</a>
-            </div>
-        `;
-        document.body.appendChild(mobileMenu);
-
-        mobileMenuButton.addEventListener('click', () => {
-            const expanded = mobileMenuButton.getAttribute('aria-expanded') === 'true';
-            mobileMenuButton.setAttribute('aria-expanded', !expanded);
-            mobileMenu.classList.toggle('hidden');
-        });
-
-        // Parallax effect for hero section
-        window.addEventListener('scroll', () => {
-            const scrolled = window.pageYOffset;
-            const parallax = document.querySelector('.parallax-bg');
-            if (parallax) {
-                parallax.style.transform = `translateY(${scrolled * 0.5}px)`;
-            }
-        });
-
-        // Timeline animation
-        const timelineItems = document.querySelectorAll('.timeline-item');
-        const timelineObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('timeline-animate');
-                }
-            });
-        }, { threshold: 0.5 });
-
-        timelineItems.forEach(item => {
-            timelineObserver.observe(item);
-        });
-    </script>
 </body>
 </html>
