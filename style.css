@@ -1,28 +1,161 @@
+/* ==========================================================================
+   Mabena Travel Management — shared design system
+   Loaded on every page. Tailwind (CDN) handles utilities; this file owns
+   brand primitives, components, animations and accessibility helpers.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap');
+
+:root {
+  --ink: #0f172a;
+  --brand-600: #0284c7;
+  --brand-700: #0369a1;
+  --gold: #c9a227;
+}
+
+html { scroll-behavior: smooth; }
+
 body {
-	padding: 2rem;
-	font-family: -apple-system, BlinkMacSystemFont, "Arial", sans-serif;
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  color: #1e293b;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
-h1 {
-	font-size: 16px;
-	margin-top: 0;
+h1, h2, h3, h4, .font-display {
+  font-family: 'Poppins', 'Inter', sans-serif;
+  letter-spacing: -0.02em;
 }
 
-p {
-	color: rgb(107, 114, 128);
-	font-size: 15px;
-	margin-bottom: 10px;
-	margin-top: 5px;
+/* --- Accessibility: skip link --------------------------------------------- */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 100;
+  background: var(--ink);
+  color: #fff;
+  padding: 0.6rem 1rem;
+  border-radius: 0.5rem;
+  transition: top 0.2s ease;
+}
+.skip-link:focus { top: 1rem; }
+
+/* Consistent, visible focus ring for keyboard users only */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--brand-600);
+  outline-offset: 2px;
+  border-radius: 0.375rem;
 }
 
-.card {
-	max-width: 620px;
-	margin: 0 auto;
-	padding: 16px;
-	border: 1px solid lightgray;
-	border-radius: 16px;
+/* --- Navigation ----------------------------------------------------------- */
+.site-nav {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: saturate(180%) blur(12px);
+  -webkit-backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.site-nav.is-scrolled {
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 8px 24px -16px rgba(15, 23, 42, 0.4);
+  border-bottom-color: rgba(15, 23, 42, 0.06);
 }
 
-.card p:last-child {
-	margin-bottom: 0;
+.nav-link { position: relative; }
+.nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -6px;
+  left: 0;
+  background-color: var(--brand-600);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+.nav-link:hover::after,
+.nav-link[aria-current="page"]::after { width: 100%; }
+
+/* --- Hero ----------------------------------------------------------------- */
+.hero-gradient {
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(2, 132, 199, 0.45), transparent 60%),
+    radial-gradient(900px 500px at 10% 110%, rgba(201, 162, 39, 0.18), transparent 55%),
+    linear-gradient(135deg, #0f172a 0%, #14304f 55%, #0c4a6e 100%);
+}
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 35%, transparent 75%);
+  mask-image: radial-gradient(ellipse at center, #000 35%, transparent 75%);
+}
+
+/* --- Cards ---------------------------------------------------------------- */
+.lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 24px 40px -16px rgba(15, 23, 42, 0.28);
+}
+
+.img-fallback {
+  background: linear-gradient(135deg, #1e293b 0%, #0369a1 100%);
+}
+
+/* --- Timeline ------------------------------------------------------------- */
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -2.45rem;
+  top: 0.35rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: var(--brand-600);
+  box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.15);
+}
+
+/* --- Forms ---------------------------------------------------------------- */
+.form-input {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.form-input:focus {
+  border-color: var(--brand-600);
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+.form-input[aria-invalid="true"] {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+}
+.field-error { display: none; }
+.field-error.is-visible { display: block; }
+
+/* --- FAQ accordion (native <details>) ------------------------------------- */
+.faq summary { list-style: none; cursor: pointer; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq .faq-chevron { transition: transform 0.25s ease; }
+.faq[open] .faq-chevron { transform: rotate(180deg); }
+
+/* --- Count-up reveal ------------------------------------------------------ */
+[data-counter] { font-variant-numeric: tabular-nums; }
+
+/* --- Reduced motion ------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .lift:hover { transform: none; }
+  [data-aos] { opacity: 1 !important; transform: none !important; }
 }
